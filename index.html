@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electrizite Club Projects</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="icon" href="favicon.ico">
+
+  <style>
+    :root {
+      --foreground: #1a1a1a;
+      --background: #f9fafb;
+      --primary: #2563eb;
+      --secondary: #6b7280;
+      --card: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #1a1a1a;
+        --foreground: #f9fafb;
+        --primary: #deeb25;
+        --secondary: #9ca3af;
+        --card: #262626;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] flex flex-col min-h-screen">
+
+  <!-- Navbar -->
+  <header class="w-full bg-[var(--foreground)] text-[var(--background)] py-4 px-6 flex justify-between items-center shadow-md">
+    <h1 class="text-xl font-bold">Electrizite</h1>
+    <nav class="space-x-6">
+      <a href="#projects" class="hover:text-[var(--primary)]">Projects</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col items-center justify-center text-center py-20 px-6">
+    <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Welcome to Electrizite</h2>
+    <p class="max-w-2xl text-lg text-[var(--secondary)]">
+      Empowering students to explore, innovate, and build impactful solutions in the world of electronics and energy.
+    </p>
+    <a href="#projects" class="mt-6 px-6 py-3 bg-[var(--primary)] text-[var(--background)] rounded-xl shadow hover:shadow-lg hover:scale-105 transition">
+      See Our Work
+    </a>
+  </section>
+
+<!-- Projects Section -->
+<section id="projects" class="w-full py-16 px-6">
+  <h3 class="text-3xl font-bold text-center mb-10">Our Projects & Initiatives</h3>
+
+  <!-- Domain Flagship -->
+  <div class="max-w-6xl mx-auto mb-16">
+    <h4 class="text-2xl font-bold mb-6 text-center">Domain Flagship</h4>
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Hybrid Hack -->
+      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden md:col-span-2">
+        <div class="w-full h-64 overflow-hidden">
+          <img src="https://aaruush22-bucket.s3.ap-south-1.amazonaws.com/a25/hybrid-hack-a25-cb406a82.webp"
+               alt="Hybrid Hack"
+               class="w-full h-full object-cover object-top">
+        </div>
+        <div class="p-6">
+          <h5 class="text-xl font-semibold mb-2">Hybrid Hack</h5>
+          <p class="text-[var(--secondary)]">
+            Power a greener dawn with hybrid innovation and sustainable intent.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Domain Events -->
+  <div class="max-w-6xl mx-auto mb-16">
+    <h4 class="text-2xl font-bold mb-6 text-center">Domain Events</h4>
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- DE-2: Electrodrift -->
+      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+        <div class="w-full h-48 overflow-hidden">
+          <img src="https://picsum.photos/400/250?random=7"
+               alt="Electrodrift"
+               class="w-full h-full object-cover object-top">
+        </div>
+        <div class="p-6">
+          <h5 class="text-xl font-semibold mb-2">Electrodrift</h5>
+          <p class="text-[var(--secondary)]">
+            A high-energy electronics event where circuits meet speed and performance challenges.
+          </p>
+        </div>
+      </div>
+
+      <!-- DE-3: Watt a Balance -->
+      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+        <div class="w-full h-48 overflow-hidden">
+          <img src="https://picsum.photos/400/250?random=8"
+               alt="Watt a Balance"
+               class="w-full h-full object-cover object-top">
+        </div>
+        <div class="p-6">
+          <h5 class="text-xl font-semibold mb-2">Watt a Balance</h5>
+          <p class="text-[var(--secondary)]">
+            An electrifying contest blending precision, balance, and electrical design skills.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Domain Activities -->
+  <div class="max-w-6xl mx-auto mb-16">
+    <h4 class="text-2xl font-bold mb-6 text-center">Domain Activities</h4>
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- DA: Voltvault -->
+      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+        <div class="w-full h-48 overflow-hidden">
+          <img src="https://picsum.photos/400/250?random=9"
+               alt="Voltvault"
+               class="w-full h-full object-cover object-top">
+        </div>
+        <div class="p-6">
+          <h5 class="text-xl font-semibold mb-2">Voltvault</h5>
+          <p class="text-[var(--secondary)]">
+            A hands-on activity exploring the fundamentals of power storage and creative circuit design.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Domain Projects -->
+  <div class="max-w-6xl mx-auto">
+    <h4 class="text-2xl font-bold mb-6 text-center">Domain Projects</h4>
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Buzz-Wire -->
+      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+        <div class="w-full h-48 overflow-hidden">
+          <img src="https://picsum.photos/400/250?random=10"
+               alt="Buzz Wire"
+               class="w-full h-full object-cover object-top">
+        </div>
+        <div class="p-6">
+          <h5 class="text-xl font-semibold mb-2">Buzz-Wire Game</h5>
+          <p class="text-[var(--secondary)]">
+            A fun electronics build testing steady hands with a live-wire challenge circuit.
+          </p>
+        </div>
+      </div>
+
+      <!-- Hand Crank Generator -->
+      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+        <div class="w-full h-48 overflow-hidden">
+          <img src="https://picsum.photos/400/250?random=11"
+               alt="Hand Crank Generator"
+               class="w-full h-full object-cover object-top">
+        </div>
+        <div class="p-6">
+          <h5 class="text-xl font-semibold mb-2">Hand Crank Generator</h5>
+          <p class="text-[var(--secondary)]">
+            A compact demonstration project showing how mechanical effort converts into usable electricity.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
