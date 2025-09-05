@@ -16,7 +16,6 @@
       --secondary: #6b7280;
       --card: #ffffff;
     }
-
     @media (prefers-color-scheme: dark) {
       :root {
         --background: #1a1a1a;
@@ -33,16 +32,19 @@
   <!-- Navbar -->
   <header class="w-full bg-[var(--foreground)] text-[var(--background)] py-4 px-6 flex justify-between items-center shadow-md">
     <h1 class="text-xl font-bold">Electrizite</h1>
-    <nav class="space-x-6">
+    <button id="menu-toggle" class="md:hidden text-[var(--background)] focus:outline-none">
+      ☰
+    </button>
+    <nav id="menu" class="hidden md:flex space-x-6">
       <a href="#projects" class="hover:text-[var(--primary)]">Projects</a>
       <a href="#aaruush2024" class="hover:text-[var(--primary)]">AARUUSH 2024</a>
     </nav>
   </header>
 
   <!-- Hero Section -->
-  <section class="flex flex-col items-center justify-center text-center py-20 px-6">
-    <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Welcome to Electrizite</h2>
-    <p class="max-w-2xl text-lg text-[var(--secondary)]">
+  <section class="flex flex-col items-center justify-center text-center py-16 sm:py-20 px-4 sm:px-6">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4">Welcome to Electrizite</h2>
+    <p class="max-w-2xl text-base sm:text-lg text-[var(--secondary)]">
       Empowering students to explore, innovate, and build impactful solutions in the world of electronics and energy.
     </p>
     <a href="#projects" class="mt-6 px-6 py-3 bg-[var(--primary)] text-[var(--background)] rounded-xl shadow hover:shadow-lg hover:scale-105 transition">
@@ -50,182 +52,164 @@
     </a>
   </section>
 
-<!-- Projects Section -->
-<section id="projects" class="w-full py-16 px-6">
-  <h3 class="text-3xl font-bold text-center mb-10">Our Projects & Initiatives</h3>
+  <!-- Projects Section -->
+  <section id="projects" class="w-full py-16 px-4 sm:px-6 md:px-10">
+    <h3 class="text-2xl sm:text-3xl font-bold text-center mb-10">Our Projects & Initiatives</h3>
 
-  <!-- Domain Flagship -->
-  <div class="max-w-6xl mx-auto mb-16">
-    <h4 class="text-2xl font-bold mb-6 text-center">Domain Flagship</h4>
-    <div class="grid md:grid-cols-2 gap-8">
-      <!-- Hybrid Hack -->
-      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden md:col-span-2">
-        <div class="w-full h-64 overflow-hidden">
-          <img src="https://aaruush22-bucket.s3.ap-south-1.amazonaws.com/a25/hybrid-hack-a25-cb406a82.webp"
-               alt="Hybrid Hack"
-               class="w-full h-full object-cover object-top">
-        </div>
-        <div class="p-6">
-          <h5 class="text-xl font-semibold mb-2">Hybrid Hack</h5>
-          <p class="text-[var(--secondary)]">
-            Power a greener dawn with hybrid innovation and sustainable intent.
-          </p>
+    <!-- Domain Flagship -->
+    <div class="max-w-6xl mx-auto mb-16">
+      <h4 class="text-xl sm:text-2xl font-bold mb-6 text-center">Domain Flagship</h4>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden md:col-span-2">
+          <div class="w-full h-56 sm:h-64 overflow-hidden">
+            <img src="https://aaruush22-bucket.s3.ap-south-1.amazonaws.com/a25/hybrid-hack-a25-cb406a82.webp"
+                 alt="Hybrid Hack"
+                 class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h5 class="text-lg sm:text-xl font-semibold mb-2">Hybrid Hack</h5>
+            <p class="text-[var(--secondary)]">Power a greener dawn with hybrid innovation and sustainable intent.</p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- Domain Events -->
-  <div class="max-w-6xl mx-auto mb-16">
-    <h4 class="text-2xl font-bold mb-6 text-center">Domain Events</h4>
-    <div class="grid md:grid-cols-2 gap-8">
-      
-      <!-- DE-1: Powerplay electronics -->
-      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
-        <div class="w-full h-48 overflow-hidden">
-          <img src="https://picsum.photos/400/250?random=8"
-               alt="Electrodrift"
-               class="w-full h-full object-cover object-top">
+    <!-- Domain Events -->
+    <div class="max-w-6xl mx-auto mb-16">
+      <h4 class="text-xl sm:text-2xl font-bold mb-6 text-center">Domain Events</h4>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+        
+        <!-- Event Cards -->
+        <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <div class="w-full h-40 sm:h-48 overflow-hidden">
+            <img src="https://picsum.photos/400/250?random=8"
+                 alt="Powerplay Electronics"
+                 class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h5 class="text-lg sm:text-xl font-semibold mb-2">Powerplay Electronics</h5>
+            <p class="text-[var(--secondary)]">A high-energy electronics event where circuits meet speed and performance challenges.</p>
+          </div>
         </div>
-        <div class="p-6">
-          <h5 class="text-xl font-semibold mb-2">Powerplay Electronics</h5>
-          <p class="text-[var(--secondary)]">
-            A high-energy electronics event where circuits meet speed and performance challenges.
-          </p>
-        </div>
-      </div>
 
-      <!-- DE-2: Electrodrift -->
-      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
-        <div class="w-full h-48 overflow-hidden">
-          <img src="https://picsum.photos/400/250?random=7"
-               alt="Electrodrift"
-               class="w-full h-full object-cover object-top">
+        <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <div class="w-full h-40 sm:h-48 overflow-hidden">
+            <img src="https://picsum.photos/400/250?random=7"
+                 alt="Electrodrift"
+                 class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h5 class="text-lg sm:text-xl font-semibold mb-2">Electrodrift</h5>
+            <p class="text-[var(--secondary)]">A high-energy electronics event where circuits meet speed and performance challenges.</p>
+          </div>
         </div>
-        <div class="p-6">
-          <h5 class="text-xl font-semibold mb-2">Electrodrift</h5>
-          <p class="text-[var(--secondary)]">
-            A high-energy electronics event where circuits meet speed and performance challenges.
-          </p>
-        </div>
-      </div>
 
-      <!-- DE-3: Watt a Balance -->
-      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
-        <div class="w-full h-48 overflow-hidden">
-          <img src="https://picsum.photos/400/250?random=8"
-               alt="Watt a Balance"
-               class="w-full h-full object-cover object-top">
-        </div>
-        <div class="p-6">
-          <h5 class="text-xl font-semibold mb-2">Watt a Balance</h5>
-          <p class="text-[var(--secondary)]">
-            An electrifying contest blending precision, balance, and electrical design skills.
-          </p>
+        <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <div class="w-full h-40 sm:h-48 overflow-hidden">
+            <img src="https://picsum.photos/400/250?random=8"
+                 alt="Watt a Balance"
+                 class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h5 class="text-lg sm:text-xl font-semibold mb-2">Watt a Balance</h5>
+            <p class="text-[var(--secondary)]">An electrifying contest blending precision, balance, and electrical design skills.</p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- Domain Activities -->
-  <div class="max-w-6xl mx-auto mb-16">
-    <h4 class="text-2xl font-bold mb-6 text-center">Domain Activities</h4>
-    <div class="grid md:grid-cols-2 gap-8">
-      <!-- DA: Voltvault -->
-      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
-        <div class="w-full h-48 overflow-hidden">
-          <img src="https://picsum.photos/400/250?random=9"
-               alt="Voltvault"
-               class="w-full h-full object-cover object-top">
-        </div>
-        <div class="p-6">
-          <h5 class="text-xl font-semibold mb-2">Voltvault</h5>
-          <p class="text-[var(--secondary)]">
-            A hands-on activity exploring the fundamentals of power storage and creative circuit design.
-          </p>
+    <!-- Domain Activities -->
+    <div class="max-w-6xl mx-auto mb-16">
+      <h4 class="text-xl sm:text-2xl font-bold mb-6 text-center">Domain Activities</h4>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+        <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <div class="w-full h-40 sm:h-48 overflow-hidden">
+            <img src="https://picsum.photos/400/250?random=9"
+                 alt="Voltvault"
+                 class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h5 class="text-lg sm:text-xl font-semibold mb-2">Voltvault</h5>
+            <p class="text-[var(--secondary)]">A hands-on activity exploring the fundamentals of power storage and creative circuit design.</p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- Domain Projects -->
-  <div class="max-w-6xl mx-auto">
-    <h4 class="text-2xl font-bold mb-6 text-center">Domain Projects</h4>
-    <div class="grid md:grid-cols-2 gap-8">
-      <!-- Buzz-Wire -->
-      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
-        <div class="w-full h-48 overflow-hidden">
-          <img src="https://picsum.photos/400/250?random=10"
-               alt="Buzz Wire"
-               class="w-full h-full object-cover">
+    <!-- Domain Projects -->
+    <div class="max-w-6xl mx-auto">
+      <h4 class="text-xl sm:text-2xl font-bold mb-6 text-center">Domain Projects</h4>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+        <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <div class="w-full h-40 sm:h-48 overflow-hidden">
+            <img src="https://picsum.photos/400/250?random=10"
+                 alt="Buzz Wire"
+                 class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h5 class="text-lg sm:text-xl font-semibold mb-2">Buzz-Wire Game</h5>
+            <p class="text-[var(--secondary)]">A fun electronics build testing steady hands with a live-wire challenge circuit.</p>
+          </div>
         </div>
-        <div class="p-6">
-          <h5 class="text-xl font-semibold mb-2">Buzz-Wire Game</h5>
-          <p class="text-[var(--secondary)]">
-            A fun electronics build testing steady hands with a live-wire challenge circuit.
-          </p>
-        </div>
-      </div>
 
-      <!-- Hand Crank Generator -->
-      <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
-        <div class="w-full h-48 overflow-hidden">
-          <img src="https://picsum.photos/400/250?random=11"
-               alt="Hand Crank Generator"
-               class="w-full h-full object-cover object-top">
-        </div>
-        <div class="p-6">
-          <h5 class="text-xl font-semibold mb-2">Hand Crank Generator</h5>
-          <p class="text-[var(--secondary)]">
-            A compact demonstration project showing how mechanical effort converts into usable electricity.
-          </p>
+        <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <div class="w-full h-40 sm:h-48 overflow-hidden">
+            <img src="https://picsum.photos/400/250?random=11"
+                 alt="Hand Crank Generator"
+                 class="w-full h-full object-cover object-top">
+          </div>
+          <div class="p-6">
+            <h5 class="text-lg sm:text-xl font-semibold mb-2">Hand Crank Generator</h5>
+            <p class="text-[var(--secondary)]">A compact demonstration project showing how mechanical effort converts into usable electricity.</p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
   <!-- Aaruush 2024 Section -->
-<section id="aaruush2024" class="w-full py-16 px-6 bg-[var(--card)]">
-  <h3 class="text-3xl font-bold text-center mb-10">Aaruush 2024</h3>
-  <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-    
-    <!-- Replace these image paths with actual files from "aaruush 2024" folder -->
-    <div class="overflow-hidden rounded-xl shadow-md">
-      <img src="./aaruush24/1.jpeg" aelt="Aaruush 2024 photo 1"
-           class="w-full h-48 object-cover hover:scale-105 transition-transform">
+  <section id="aaruush2024" class="w-full py-16 px-4 sm:px-6 md:px-10 bg-[var(--card)]">
+    <h3 class="text-2xl sm:text-3xl font-bold text-center mb-10">Aaruush 2024</h3>
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div class="overflow-hidden rounded-xl shadow-md">
+        <img src="./aaruush24/1.jpeg" alt="Aaruush 2024 photo 1"
+             class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition-transform">
+      </div>
+      <div class="overflow-hidden rounded-xl shadow-md">
+        <img src="./aaruush24/2.jpeg" alt="Aaruush 2024 photo 2"
+             class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition-transform">
+      </div>
+      <div class="overflow-hidden rounded-xl shadow-md">
+        <img src="./aaruush24/3.jpeg" alt="Aaruush 2024 photo 3"
+             class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition-transform">
+      </div>
+      <div class="overflow-hidden rounded-xl shadow-md">
+        <img src="./aaruush24/4.jpeg" alt="Aaruush 2024 photo 4"
+             class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition-transform">
+      </div>
+      <div class="overflow-hidden rounded-xl shadow-md">
+        <img src="./aaruush24/5.jpeg" alt="Aaruush 2024 photo 5"
+             class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition-transform">
+      </div>
+      <div class="overflow-hidden rounded-xl shadow-md">
+        <img src="./aaruush24/6.jpeg" alt="Aaruush 2024 photo 6"
+             class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition-transform">
+      </div>
+      <div class="overflow-hidden rounded-xl shadow-md sm:col-span-2 lg:col-span-2">
+        <img src="./aaruush24/7.jpeg" alt="Aaruush 2024 photo 7"
+             class="w-full h-64 sm:h-80 object-cover hover:scale-105 transition-transform">
+      </div>
     </div>
-    
-    <div class="overflow-hidden rounded-xl shadow-md">
-      <img src="./aaruush24/2.jpeg" aelt="Aaruush 2024 photo 2"
-           class="w-full h-48 object-cover hover:scale-105 transition-transform">
-    </div>
-    
-    <div class="overflow-hidden rounded-xl shadow-md">
-      <img src="./aaruush24/3.jpeg" aelt="Aaruush 2024 photo 3"
-           class="w-full h-48 object-cover hover:scale-105 transition-transform">
-    </div>
-    
-    <div class="overflow-hidden rounded-xl shadow-md">
-      <img src="./aaruush24/4.jpeg" aelt="Aaruush 2024 photo 4"
-           class="w-full h-48 object-cover hover:scale-105 transition-transform">
-    </div>
-    
-    <div class="overflow-hidden rounded-xl shadow-md">
-      <img src="./aaruush24/5.jpeg" alt="Aaruush 2024 photo 5"
-           class="w-full h-48 object-cover hover:scale-105 transition-transform">
-    </div>
-    
-    <div class="overflow-hidden rounded-xl shadow-md">
-      <img src="./aaruush24/6.jpeg" alt="Aaruush 2024 photo 6"
-           class="w-full h-48 object-cover hover:scale-105 transition-transform">
-    </div>
-    
-    <div class="overflow-hidden rounded-xl shadow-md md:col-span-2 lg:col-span-2">
-      <img src="./aaruush24/7.jpeg" alt="Aaruush 2024 photo 7"
-           class="w-full h-64 object-cover hover:scale-105 transition-transform">
-    </div>
-  </div>
-</section>
+  </section>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById("menu-toggle").addEventListener("click", function() {
+      document.getElementById("menu").classList.toggle("hidden");
+      document.getElementById("menu").classList.toggle("flex");
+      document.getElementById("menu").classList.toggle("flex-col");
+      document.getElementById("menu").classList.toggle("space-y-4");
+    });
+  </script>
 </body>
 </html>
