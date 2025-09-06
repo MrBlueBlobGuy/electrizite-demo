@@ -9,12 +9,17 @@
   <link rel="icon" href="favicon.ico">
 
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+
+
     :root {
       --foreground: #1a1a1a;
       --background: #f9fafb;
       --primary: #2563eb;
       --secondary: #6b7280;
       --card: #ffffff;
+      --font-roboto-flex: "Roboto Flex", sans-serif 
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -31,7 +36,10 @@
 
   <!-- Navbar -->
   <header class="w-full bg-[var(--foreground)] text-[var(--background)] py-4 px-6 flex justify-between items-center shadow-md">
-    <h1 class="text-xl font-bold">Electrizite</h1>
+    <div class="flex flex-row">
+      <img src="favicon.ico" alt="" class="w-[32px] h-[32px]" srcset="">
+      <h1 class="text-xl font-bold">Electrizite</h1>
+    </div>
     <button id="menu-toggle" class="md:hidden text-[var(--background)] focus:outline-none">
       ☰
     </button>
@@ -43,7 +51,7 @@
 
   <!-- Hero Section -->
   <section class="flex flex-col items-center justify-center text-center py-16 sm:py-20 px-4 sm:px-6">
-    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4">Welcome to Electrizite</h2>
+    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4" style="font-family: var(--font-roboto-flex);">Welcome to Electrizite</h2>
     <p class="max-w-2xl text-base sm:text-lg text-[var(--secondary)]">
       Empowering students to explore, innovate, and build impactful solutions in the world of electronics and energy.
     </p>
@@ -82,7 +90,7 @@
         <!-- Event Cards -->
         <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
           <div class="w-full h-40 sm:h-48 overflow-hidden">
-            <img src="https://picsum.photos/400/250?random=8"
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Arduino_ftdi_chip-1.jpg/1200px-Arduino_ftdi_chip-1.jpg"
                  alt="Powerplay Electronics"
                  class="w-full h-full object-cover object-top">
           </div>
@@ -94,9 +102,9 @@
 
         <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
           <div class="w-full h-40 sm:h-48 overflow-hidden">
-            <img src="https://picsum.photos/400/250?random=7"
+            <img src="./img2.jpg"
                  alt="Electrodrift"
-                 class="w-full h-full object-cover object-top">
+                 class="w-full h-full object-cover object-cover">
           </div>
           <div class="p-6">
             <h5 class="text-lg sm:text-xl font-semibold mb-2">Electrodrift</h5>
@@ -106,7 +114,7 @@
 
         <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
           <div class="w-full h-40 sm:h-48 overflow-hidden">
-            <img src="https://picsum.photos/400/250?random=8"
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRvPT0B6xfEXJLRlIGazMnvtDRjiXecOn5TQ&s"
                  alt="Watt a Balance"
                  class="w-full h-full object-cover object-top">
           </div>
@@ -124,7 +132,7 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
         <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
           <div class="w-full h-40 sm:h-48 overflow-hidden">
-            <img src="https://picsum.photos/400/250?random=9"
+            <img src="https://cdn.rohde-schwarz.com/image/market-segments/industry-components-and-research-electronic-design-electronic-design-keyvisual-rohde-schwarz_200_104856_2880_1620_6.jpg"
                  alt="Voltvault"
                  class="w-full h-full object-cover object-top">
           </div>
@@ -142,7 +150,7 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
         <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
           <div class="w-full h-40 sm:h-48 overflow-hidden">
-            <img src="https://picsum.photos/400/250?random=10"
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPe_1ISrkw1vKWvlUo9S7Nn8e8hJq-5gznLA&s"
                  alt="Buzz Wire"
                  class="w-full h-full object-cover">
           </div>
@@ -154,7 +162,7 @@
 
         <div class="bg-[var(--card)] rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
           <div class="w-full h-40 sm:h-48 overflow-hidden">
-            <img src="https://picsum.photos/400/250?random=11"
+            <img src="https://res.cloudinary.com/engineering-com/image/upload/w_640,h_640,c_limit,q_auto,f_auto/electronics_square_ahj38r.jpg"
                  alt="Hand Crank Generator"
                  class="w-full h-full object-cover object-top">
           </div>
